@@ -1,0 +1,33 @@
+{
+ "schema": "cain42.external-reproduction.v1",
+ "record": "KSR-20 | KSR-92 | KSR-113..116K",
+ "level": "2_reanalysis | 3_reimplementation | 4_external_reproduction",
+ "submitter": {
+  "name": "",
+  "affiliation": "",
+  "public_key_ed25519_hex": "",
+  "public_key_location_url": "",
+  "independence_statement": "I am not an author of CAIN-42 and not an employee or contractor of FIRME AI CORPORATION.",
+  "conflicts": ""
+ },
+ "used_cain_code": false,
+ "seeds_or_salts": "",
+ "task_families": "",
+ "compute": "",
+ "results": [
+  {
+   "contrast": "",
+   "estimate": null,
+   "ci95": [
+    null,
+    null
+   ],
+   "n": null,
+   "decision": "CONFIRMED | INFORMATIVE_NULL | UNDERPOWERED | NEGATIVE"
+  }
+ ],
+ "verdict": "REPRODUCED | PARTIAL | NOT_REPRODUCED",
+ "notes": "",
+ "signed_at": "",
+ "signature_ed25519_hex": "(over canonical JSON of every field except this one)"
+}

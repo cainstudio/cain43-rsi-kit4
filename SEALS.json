@@ -1,0 +1,35 @@
+{
+ "schema": "cain42.rsi-kit4.seals.v1",
+ "records": [
+  {
+   "id": "KSR-20",
+   "bundle": "ksr20-governed-rsi-2026-12-02",
+   "verifier": "verify_ksr20_offline.py",
+   "seal": "OMEGA-000001636",
+   "seal_verdict": "ALLOWED",
+   "seal_root": "73ac9f3c231b39de1fbb5dcd55b72a4968c963ec422e2b475211dac339158a66",
+   "sealed_at": "2026-12-02T11:14:05Z",
+   "bundle_url": "https://clawx.click/evidence/ksr20-governed-rsi-2026-12-02/"
+  },
+  {
+   "id": "KSR-92",
+   "bundle": "ksr92-shared-mechanism-discovery-2026-12-07",
+   "verifier": "verify_ksr92_offline.py",
+   "seal": "OMEGA-000002065",
+   "seal_verdict": "ALLOWED",
+   "seal_root": "dfc7ff708cbb7c65efcbd3172d713f484df5a070508a5edcf09b8f71aa815eaa",
+   "sealed_at": "2026-12-07T06:13:59Z",
+   "bundle_url": "https://clawx.click/evidence/ksr92-shared-mechanism-discovery-2026-12-07/"
+  },
+  {
+   "id": "KSR-113..116K",
+   "bundle": "ksr113-116k-recursive-improvement-2026-12-08",
+   "verifier": "verify.py",
+   "seal": "OMEGA-000002107",
+   "seal_verdict": "ALLOWED",
+   "seal_root": "manifest-sha256:bbd62a4ad82f44558ce88547bd261adf755785404105bef226bd46c4c4c07d9b",
+   "sealed_at": "2026-12-08T14:42:03Z",
+   "bundle_url": "https://clawx.click/evidence/ksr113-116k-recursive-improvement-2026-12-08/"
+  }
+ ]
+}

@@ -60,3 +60,11 @@ Submissions are published unedited beside the records, including FAIL results. N
 The engine source of KSR-113..116K is withheld under the CAIN IP policy, so levels 3 and 4 are
 reimplementations by design. Every withdrawn file's SHA-256 is listed in `bundles/ksr113-116k-recursive-improvement-2026-12-08/SOURCE_WITHDRAWN.json`
 and matches the hash committed in its preregistration.
+
+## Known packaging defect (disclosed)
+
+The sealed KSR-113..116K bundle lists a Python bytecode file, `ksr115/__pycache__/verify_stats.cpython-314.pyc`,
+in its manifest, but its own `.gitignore` excludes `__pycache__/`. A plain `git clone` therefore drops that file,
+and the bundle verifier reports 384/385. This repository force-adds the file so the sealed bundle verifies
+unchanged (385/385). The file is a by-product of running the verifier; it carries no evidence.
+The first RSI-KIT-4 seal (OMEGA-000002116) is superseded because its verifier also walked `.git/` in a clone.

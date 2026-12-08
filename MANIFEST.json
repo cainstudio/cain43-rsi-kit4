@@ -1,10 +1,10 @@
 {
- "created_at": "2026-12-08T19:26:56Z",
+ "created_at": "2026-12-08T19:33:43Z",
  "engine_withheld": true,
  "external_review": "NOT_OBTAINED",
  "files": {
   "CHALLENGES.md": "d5f30bf43482a8030e5c4000bc89780d08ca9d2a5c61f560d5bdde2e6b7db5ec",
-  "README.md": "0add932b6c89ee28488af168612258fbd7ba63c4fb7fb349c59000ba35f3faf2",
+  "README.md": "e5f763b6f3815ba8a368668ad78ee6ecba3152fe0a77b17c4de677ae90940459",
   "SEALS.json": "b01c581b1b00b652e249dc76fb46eff67eb2ad6722060c2534fc84d682a52684",
   "SUBMISSION_TEMPLATE.json": "6b42dd05a9e90be581d44f41a09c6b8c0cba32a632168f8b39345c09c8c48713",
   "bundles/ksr113-116k-recursive-improvement-2026-12-08/.github/workflows/external-eval.yml": "435f195d3947df768b2bd055917474f988141b9305d06b4f02e2583eed183812",
@@ -109,15 +109,15 @@
   "bundles/ksr92-shared-mechanism-discovery-2026-12-07/VERIFICATION_RESULTS.json": "6ee69b6c757da9bc302958a7b7473da445422826f20f9b2b3dfe2d5000021037",
   "bundles/ksr92-shared-mechanism-discovery-2026-12-07/prereg_sha256.txt": "fd8ff1ae63412af59511a6e2dff3cf87dbf53a1b0e37f4ce114102f7d446b174",
   "bundles/ksr92-shared-mechanism-discovery-2026-12-07/verify_ksr92_offline.py": "92b0ade184283cecf0b0506967ebe62beb6d0b6092acc3628d5eec1f66af5886",
-  "verify_rsi_kit4.py": "2c1e42abac80b5f63fa3082df805e8901923ec9b973808a7c56241e4d28532b5"
+  "verify_rsi_kit4.py": "9174e1ff9ad90daeb4d7854f7019c7098d41605ba380efe9c9eee2ac3956cba2"
  },
  "independent_levels_2_to_4": 0,
- "merkle_root": "a24b72dcc2defe35cc3c72e00dc717390617a11a9ca7dfd9a4a9c71eebfc3ef7",
+ "merkle_root": "541d2abffdc450aed8426f9c4c89a1ab9b9a520b739dd20204ae116497fdd811",
  "model_calls": 0,
  "name": "rsi-kit-4-2026-12-08",
  "pubkey_ed25519": "5c48ef09b2232f79736364114f9bdb55fd7c8fa1b85898fa7f139b40998479a6",
  "schema": "cain42.rsi-kit4.manifest.v1",
- "signature": "83bfcf95916eaae3394507e788e45488f7ba51e70f42ab5b27959d3f7538dfc24622d67a72b87c48d3c692f7086b2505b4b5aafa430d97a3a717db53503a0608",
+ "signature": "770636eadb5fded61a41c3f14465e14c15033c0d3e8231d51e8257cc9b01572a32aec07d1decfbae4e10d2fcd218c4f06c5690b367b923a0d612bf271605e30c",
  "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "study": "RSI-KIT-4",
  "verifier": "verify_rsi_kit4.py"

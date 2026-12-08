@@ -48,7 +48,8 @@ def main() -> int:
         check("kit manifest signature", True)
     except Exception as e:
         check("kit manifest signature", False, e)
-    files = sorted(p for p in root.rglob("*") if p.is_file() and not (p.parent == root and p.name in SKIP))
+    files = sorted(p for p in root.rglob("*") if p.is_file() and not (p.parent == root and p.name in SKIP)
+                   and p.relative_to(root).parts[0] not in (".git", ".github"))
     check("kit file set", set(man["files"]) == {str(p.relative_to(root)) for p in files})
     check("kit file hashes", all(man["files"].get(str(p.relative_to(root))) == sha(p.read_bytes()) for p in files))
     check("kit merkle", man["merkle_root"] == merkle(files))

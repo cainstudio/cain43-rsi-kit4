@@ -45,8 +45,18 @@ or KSR-34.
 generation, so they are no-inheritance controls, not compute-matched ones. See the KSR-143
 phase-1 audit (`docs/evolution-ksr143/PHASE1_FORENSIC_AUDIT.md`).
 
-**KSR-20 re-run:** a same-team re-run of KSR-20 on fresh salts is in progress under KSR-143R. When
-it lands it will be level 1 (internal), not an independent reproduction.
+**KSR-20 re-run (KSR-143R, same team, level 1).** The frozen engine was re-run on two fresh salts × 48 worlds:
+`KSR20_REPRODUCED`. Diagnosis improver vs frozen improver: **0.598 vs 0.387** (+0.211, at least 0.05 on each salt);
+transfer +0.136. Non-inferior to the twice-compute control. The meta-step is still worse (−0.099), and causal memory
+still equals shuffled memory. This is an internal re-run, not an independent reproduction.
+
+**KSR-81R missing control (KSR-143R phase 2b).** This control keeps its library across generations. At equal compute
+(3x budget, 1.001x the full arm's operations, 40 fresh seeds), the recursive meta arm beats the frozen improver by only
+**+0.043** (p = 4e-4). That is below the 0.05 SESOI: `NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE`. At 4x budget the frozen
+improver ties.
+
+KSR-143R is **not sealed or published yet**. Cite it as commit `a44b2e7ee` and `artifacts/ksr143r/KSR143R_REPORT.json`
+in the CAIN repository. It has no OMEGA number or public URL.
 
 ## How to reach level 2, 3 or 4
 

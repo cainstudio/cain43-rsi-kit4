@@ -1,10 +1,10 @@
 {
- "created_at": "2026-12-08T19:37:40Z",
+ "created_at": "2026-12-08T19:43:03Z",
  "engine_withheld": true,
  "external_review": "NOT_OBTAINED",
  "files": {
   "CHALLENGES.md": "d5f30bf43482a8030e5c4000bc89780d08ca9d2a5c61f560d5bdde2e6b7db5ec",
-  "README.md": "e5f763b6f3815ba8a368668ad78ee6ecba3152fe0a77b17c4de677ae90940459",
+  "README.md": "9f4f1bb0577e774281e670d7bb5cde63e5894bddb9365066c0b5729f17fea5a6",
   "SEALS.json": "b01c581b1b00b652e249dc76fb46eff67eb2ad6722060c2534fc84d682a52684",
   "SUBMISSION_TEMPLATE.json": "6b42dd05a9e90be581d44f41a09c6b8c0cba32a632168f8b39345c09c8c48713",
   "bundles/ksr113-116k-recursive-improvement-2026-12-08/.github/workflows/external-eval.yml": "435f195d3947df768b2bd055917474f988141b9305d06b4f02e2583eed183812",
@@ -111,12 +111,12 @@
   "verify_rsi_kit4.py": "9174e1ff9ad90daeb4d7854f7019c7098d41605ba380efe9c9eee2ac3956cba2"
  },
  "independent_levels_2_to_4": 0,
- "merkle_root": "3179852fa68586fa51ed382af4ed9ced7119d8fd1b04809f69ba0c9d6551c2b2",
+ "merkle_root": "232b692e75186bfe33505efd4d1840b86835c88bb8d713611f147be9a3641464",
  "model_calls": 0,
  "name": "rsi-kit-4-2026-12-08",
  "pubkey_ed25519": "5c48ef09b2232f79736364114f9bdb55fd7c8fa1b85898fa7f139b40998479a6",
  "schema": "cain42.rsi-kit4.manifest.v1",
- "signature": "fa3aae24dc5dbc80b2e57e284473ee94fac27dca2f73e3eebe0eee28dbcc5894f74cbc0b1907dec947f394fdb0ee525cce78991ca9f6c5dec4e5db4b85060c09",
+ "signature": "73051881852c77b5a5ee495b93e800df5963728a30cf08dffdb1c6abb3f725493ddc3b94fc5fd37b3ed00f4128ad6080abdca8814a49b18b9f079a45d5445405",
  "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "study": "RSI-KIT-4",
  "verifier": "verify_rsi_kit4.py"
